@@ -1,10 +1,6 @@
 # Jonathan R. Reed
 
-Dallas-based AI security and software builder focused on LLM red teaming, RAG security, secure AI deployment, local-first tools, and native macOS software.
-
-Open to internship and entry-level roles in AI security, safeguards, security engineering, and software engineering. Remote or Dallas-area.
-
-I’m studying sociology at UT Dallas. That background changes how I look at technical systems, especially incentives, workarounds, trust, and what happens when a safeguard meets real users.
+Dallas-based AI security & software builder focused on LLM's, security, local-first tools, & macOS software.
 
 ## Selected work
 
@@ -16,9 +12,6 @@ I’m studying sociology at UT Dallas. That background changes how I look at tec
 | [Waves](https://github.com/JonathanRReed/Waves) | A native macOS per-app audio mixer for volume, EQ, output routing, and focus rules. [Live site](https://waves.jonathanrreed.com/) |
 | [AI Stats](https://github.com/JonathanRReed/Ai-stats) | Brings model pricing, provider, latency, speed, and benchmark sources into one comparison workbench. [Case study](https://jonathanrreed.com/projects/ai-stats/) |
 
-## What I use most
-
-Python, TypeScript, Swift, Rust, Astro, Bun, FastAPI, and Cloudflare.
 
 ## Links
 
