@@ -7,7 +7,7 @@ Dallas-based AI security & software builder focused on LLM's, security, local-fi
 | Project | What it does |
 | --- | --- |
 | [RAGFuzz](https://github.com/JonathanRReed/RAGFuzz) | Tests retrieval systems against prompt injection, poisoning, leakage, and multi-turn failures. [Case study](https://jonathanrreed.com/projects/ragfuzz/) |
-| [PoliBench](https://jonathanrreed.com/projects/polibench/) | Compares AI assistants under locked run plans with auditable prompts, scores, receipts, and release checks. |[Live site]((https://polibench.jonathanrreed.com/)) |
+| [PoliBench](https://jonathanrreed.com/projects/polibench/) | Comparing LLMs under locked run plans with auditable prompts, scores, receipts, & release checks. [Live site](https://polibench.jonathanrreed.com/) |
 | [Apple MCPs](https://github.com/JonathanRReed/Apple-MCPs) | Gives agents structured local access to native Mac apps through explicit MCP tools and safety modes. [Case study](https://jonathanrreed.com/projects/apple-mcps/) |
 | [Waves](https://github.com/JonathanRReed/Waves) | A native macOS per-app audio mixer for volume, EQ, output routing, and focus rules. [Live site](https://waves.jonathanrreed.com/) |
 | [AI Stats](https://github.com/JonathanRReed/Ai-stats) | Brings model pricing, provider, latency, speed, and benchmark sources into one comparison workbench. [Live site](https://aistats.jonathanrreed.com/) |
